@@ -1,5 +1,5 @@
 {
- "about": "LANDING K 봉인 장부. 예측(예상 도착 시기)을 공개한 날 봉인한다. 줄을 지우거나 고치지 않고, 시기가 바뀌면 changes에 덧붙인다. fp = sha256(prev|id|eta|sealed), 첫 줄의 prev는 0 64개.",
+ "about": "LANDING K 봉인 장부. 예측(예상 도착 시기)을 공개한 날 봉인한다. 줄을 지우거나 고치지 않고, 시기가 바뀌면 changes에 덧붙인다. fp = sha256(prev|id|eta|sealed), 첫 줄의 prev는 0 64개. gates = 한국 도착 관문 판정을 매긴 날과 그 지문. 점수 자체는 공개하지 않는다 — 나중에 원본을 내놓으면 그날 매긴 것이 맞는지 이 지문으로 확인할 수 있다.",
  "entries": [
   {
    "n": 1,
@@ -10,7 +10,14 @@
    "commit": "20ea9e215e15",
    "prev": "0000000000000000000000000000000000000000000000000000000000000000",
    "fp": "144f443036c41c679ebd97add96ba5621038b5b91a01a184b8001f5b84e078ba",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-15",
+     "h": "cd2da2f87fdff646"
+    },
+    "changes": []
+   }
   },
   {
    "n": 2,
@@ -32,7 +39,14 @@
    "commit": "20ea9e215e15",
    "prev": "a7ea65e000ac9349c9fda782f23d2f56a84788e7c3700d02ab98a3df8344a426",
    "fp": "a79d57aab2e8f150885afa2be83cf02aa1b2e067e1c50cd9414c3557d15c887d",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-19",
+     "h": "63959ccf786216a4"
+    },
+    "changes": []
+   }
   },
   {
    "n": 4,
@@ -43,7 +57,14 @@
    "commit": "fdaa42d753fb",
    "prev": "a79d57aab2e8f150885afa2be83cf02aa1b2e067e1c50cd9414c3557d15c887d",
    "fp": "2101b28d13fe8dcc287d7cd45694483fe57cdfbded4f155145633f1e456ded4a",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-20",
+     "h": "43ef6c507d20ad25"
+    },
+    "changes": []
+   }
   },
   {
    "n": 5,
@@ -54,7 +75,14 @@
    "commit": "9d9b819a22ec",
    "prev": "2101b28d13fe8dcc287d7cd45694483fe57cdfbded4f155145633f1e456ded4a",
    "fp": "9d9789edfcb94cb31e7a5adb1523e75eda4810066854bfe5f53db646f5e1d643",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-15",
+     "h": "52da94d8d444efc9"
+    },
+    "changes": []
+   }
   },
   {
    "n": 6,
@@ -65,7 +93,14 @@
    "commit": "9d9b819a22ec",
    "prev": "9d9789edfcb94cb31e7a5adb1523e75eda4810066854bfe5f53db646f5e1d643",
    "fp": "e7c89d8f184b681adc8f48a9894a0a86fc98d843bf19eceee144eb2f20118a9e",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-16",
+     "h": "f0489bb8d5ff9984"
+    },
+    "changes": []
+   }
   },
   {
    "n": 7,
@@ -76,7 +111,14 @@
    "commit": "9d9b819a22ec",
    "prev": "e7c89d8f184b681adc8f48a9894a0a86fc98d843bf19eceee144eb2f20118a9e",
    "fp": "0fd2e146ff66a6d5d08c599470e2edaf80b97ffd2bbc59da8db3b6df2ce035cf",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-16",
+     "h": "1f263995b1933188"
+    },
+    "changes": []
+   }
   },
   {
    "n": 8,
@@ -87,7 +129,14 @@
    "commit": "8dd21f7b3866",
    "prev": "0fd2e146ff66a6d5d08c599470e2edaf80b97ffd2bbc59da8db3b6df2ce035cf",
    "fp": "7ef732639ed39a98adbdb356ef5a75543093dbf84797e10aad04293cfd356030",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "02f04776d9a5dd5e"
+    },
+    "changes": []
+   }
   },
   {
    "n": 9,
@@ -98,7 +147,14 @@
    "commit": "9d9b819a22ec",
    "prev": "7ef732639ed39a98adbdb356ef5a75543093dbf84797e10aad04293cfd356030",
    "fp": "313dc8d82e5e62ae1def9c55cea0c32826a1ef623682e60a9d4d04bfc1f9ef60",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-16",
+     "h": "25e8057ea3e56dce"
+    },
+    "changes": []
+   }
   },
   {
    "n": 10,
@@ -120,7 +176,14 @@
    "commit": "7b669b049894",
    "prev": "585920b6fd1f95f5def5fe94c70e42dabce2164a34d0db1f04227aa8945ad9ac",
    "fp": "f458d5a45d9b3f79ca43181902144534a5ab27183f9ff70816bc8a27e6c16659",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "a82f98b9bb235424"
+    },
+    "changes": []
+   }
   },
   {
    "n": 12,
@@ -131,7 +194,14 @@
    "commit": "5f7669b4996d",
    "prev": "f458d5a45d9b3f79ca43181902144534a5ab27183f9ff70816bc8a27e6c16659",
    "fp": "734086370a6955acf98520ca45ed7b18003a91f5cf6a1d9ebe93d2eae4c0ac30",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "33df708aa2388fe6"
+    },
+    "changes": []
+   }
   },
   {
    "n": 13,
@@ -153,7 +223,14 @@
    "commit": "9d9b819a22ec",
    "prev": "3934e64f872886be31b895f3cb40a38493b2a77d0f2e9fd602120af8627433a0",
    "fp": "2fb26a76ccae78075d5ce82f6030a48ecbc685b7cc27c94944b79684a772fb39",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-16",
+     "h": "9667ce37e75ff08e"
+    },
+    "changes": []
+   }
   },
   {
    "n": 15,
@@ -164,7 +241,14 @@
    "commit": "9d9b819a22ec",
    "prev": "2fb26a76ccae78075d5ce82f6030a48ecbc685b7cc27c94944b79684a772fb39",
    "fp": "dd5ac6ab87a64ca77eef0f222c5f5b15df6f80f3f77488aa45a26fe17e8fa2ce",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-16",
+     "h": "47c8689386f1ca30"
+    },
+    "changes": []
+   }
   },
   {
    "n": 16,
@@ -175,18 +259,32 @@
    "commit": "9d9b819a22ec",
    "prev": "dd5ac6ab87a64ca77eef0f222c5f5b15df6f80f3f77488aa45a26fe17e8fa2ce",
    "fp": "57c7fc31e1921ab8a8088f9128602a94c98fdb836c8b0aa23a8eab4fe4604f78",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-17",
+     "h": "13263eabd4c066d1"
+    },
+    "changes": []
+   }
   },
   {
    "n": 17,
    "id": "2026-12-05-eu-infants-france-screen-ban",
-   "title": "프랑스, 3세 미만 아이에게 화면 보여 주는 걸 법으로 금지했다",
+   "title": "프랑스, 어린이집에서 3세 미만 아이에게 화면 보여 주는 걸 금지했다",
    "eta": "2027 하반기",
    "sealed": "2026-12-05",
    "commit": "9d9b819a22ec",
    "prev": "57c7fc31e1921ab8a8088f9128602a94c98fdb836c8b0aa23a8eab4fe4604f78",
    "fp": "4c684c526578ba5caa98e3e439db80eb72191e4b1ce96ff828279df936ca4034",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-17",
+     "h": "4c4fa5e87cc491ba"
+    },
+    "changes": []
+   }
   },
   {
    "n": 18,
@@ -197,7 +295,14 @@
    "commit": "bdddf776f5b2",
    "prev": "4c684c526578ba5caa98e3e439db80eb72191e4b1ce96ff828279df936ca4034",
    "fp": "5cb95fb9dc495951bfdcda40a5dd5c5b91d52932878cf582973c8fc0796cc513",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "b2d9c25701c45eec"
+    },
+    "changes": []
+   }
   },
   {
    "n": 19,
@@ -208,7 +313,14 @@
    "commit": "f9a00d57babd",
    "prev": "5cb95fb9dc495951bfdcda40a5dd5c5b91d52932878cf582973c8fc0796cc513",
    "fp": "a3c1d5ea21f99fd6e2c7afe730344d6a49d97d1774bb61102665fb03abdde241",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "aab24c915814874d"
+    },
+    "changes": []
+   }
   },
   {
    "n": 20,
@@ -219,18 +331,32 @@
    "commit": "9d9b819a22ec",
    "prev": "a3c1d5ea21f99fd6e2c7afe730344d6a49d97d1774bb61102665fb03abdde241",
    "fp": "fa99df20b7592f5be855e66a187b63f2639d14a75a34123195b40065fdbab4f9",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-17",
+     "h": "e252cc9eafd9094e"
+    },
+    "changes": []
+   }
   },
   {
    "n": 21,
    "id": "2026-12-05-jp-20s-ear-seed-jewelry",
-   "title": "일본 20대 여성이 귀에 붙이는 '귀 경혈 주얼리' — 올해 상반기 유행 1위",
+   "title": "일본 20대 여성이 귀에 붙이는 '귀 경혈 주얼리' — 2025년 상반기 유행 1위",
    "eta": "2027 상반기",
    "sealed": "2026-12-05",
    "commit": "9d9b819a22ec",
    "prev": "fa99df20b7592f5be855e66a187b63f2639d14a75a34123195b40065fdbab4f9",
    "fp": "07ef076646cd3ceecf48cf49609fc0e7e7669859bb77bfed961ef04ca57fdc15",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-17",
+     "h": "84f54c5ac14b378e"
+    },
+    "changes": []
+   }
   },
   {
    "n": 22,
@@ -241,7 +367,14 @@
    "commit": "b3e9fd66deb9",
    "prev": "07ef076646cd3ceecf48cf49609fc0e7e7669859bb77bfed961ef04ca57fdc15",
    "fp": "574595363ad3cedbfe861779f40aab9d69ebdf55fb0284513d632c061e2af52c",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-22",
+     "h": "256d81d28c043173"
+    },
+    "changes": []
+   }
   },
   {
    "n": 23,
@@ -263,7 +396,14 @@
    "commit": "9d9b819a22ec",
    "prev": "c0db99cb2f17d327acb5692c576ddaa1f67c705ea77f1a55266e5cb21a7ec80b",
    "fp": "0b80f40a56a5e9a69175ba2497b77068a9bf7fe8bdd0165afa94147f28e956e9",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-17",
+     "h": "9ec00b9d089becec"
+    },
+    "changes": []
+   }
   },
   {
    "n": 25,
@@ -274,7 +414,14 @@
    "commit": "9d9b819a22ec",
    "prev": "0b80f40a56a5e9a69175ba2497b77068a9bf7fe8bdd0165afa94147f28e956e9",
    "fp": "d985aced6e57786aa60bea1c8b331b0bb20f18b69416cea25d5d62eb3dde82d0",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "9e549d10ec825a3c"
+    },
+    "changes": []
+   }
   },
   {
    "n": 26,
@@ -285,7 +432,14 @@
    "commit": "119e0c6a731a",
    "prev": "d985aced6e57786aa60bea1c8b331b0bb20f18b69416cea25d5d62eb3dde82d0",
    "fp": "8d58c68b05c2dcf61312533cb9a625d9edc68801864efa87224d8e2d97dbc7a6",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-22",
+     "h": "1daaef3c41ac4f39"
+    },
+    "changes": []
+   }
   },
   {
    "n": 27,
@@ -296,18 +450,32 @@
    "commit": "67a79d3c18de",
    "prev": "8d58c68b05c2dcf61312533cb9a625d9edc68801864efa87224d8e2d97dbc7a6",
    "fp": "90456674decc9e217c7f06264ebfcb991b16aa2966ca937cf12ede19db657c22",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-22",
+     "h": "445c9e6993e2efd7"
+    },
+    "changes": []
+   }
   },
   {
    "n": 28,
    "id": "2026-12-05-jp-teens-sticker-book",
-   "title": "일본 여중고생 올해의 물건 1위는 '스티커 수첩' — 헤이세이 소녀 문화의 귀환",
+   "title": "일본 여중고생 2025년 물건 1위는 '스티커 수첩' — 헤이세이 소녀 문화의 귀환",
    "eta": "2026 하반기",
    "sealed": "2026-12-05",
    "commit": "9d9b819a22ec",
    "prev": "90456674decc9e217c7f06264ebfcb991b16aa2966ca937cf12ede19db657c22",
    "fp": "db12a69bda5bfbaa39c7cf8417dd45b5b4509b5c1c8e7b78e74932fd84d5c20f",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "5d7cfa93abecc3cb"
+    },
+    "changes": []
+   }
   },
   {
    "n": 29,
@@ -318,18 +486,32 @@
    "commit": "662a46e17121",
    "prev": "db12a69bda5bfbaa39c7cf8417dd45b5b4509b5c1c8e7b78e74932fd84d5c20f",
    "fp": "fd8d9a5001cce6760db205632e213a2a97404d8fce504cd7e91e4aaf75e72558",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-22",
+     "h": "64c8a1732b71de9d"
+    },
+    "changes": []
+   }
   },
   {
    "n": 30,
    "id": "2026-12-05-us-20s-no-buy-challenge",
-   "title": "미국 20대의 '올해는 안 사기(No Buy 2025)' 챌린지",
+   "title": "미국 20대의 '1년 안 사기(No Buy 2025)' 챌린지",
    "eta": "2026 하반기",
    "sealed": "2026-12-05",
    "commit": "9d9b819a22ec",
    "prev": "fd8d9a5001cce6760db205632e213a2a97404d8fce504cd7e91e4aaf75e72558",
    "fp": "b0cad66b3f74cbae3a3f52730bd7da8c8016048191799cbed09042d7a5b62385",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "21a702b763c95e4d"
+    },
+    "changes": []
+   }
   },
   {
    "n": 31,
@@ -340,7 +522,14 @@
    "commit": "9d9b819a22ec",
    "prev": "b0cad66b3f74cbae3a3f52730bd7da8c8016048191799cbed09042d7a5b62385",
    "fp": "4ee6889e45b3f554ef4365f06380ad1566eecbb7e501676eadc1f7ab39a2f0ee",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "e3d58b5f629c0162"
+    },
+    "changes": []
+   }
   },
   {
    "n": 32,
@@ -351,7 +540,14 @@
    "commit": "9d9b819a22ec",
    "prev": "4ee6889e45b3f554ef4365f06380ad1566eecbb7e501676eadc1f7ab39a2f0ee",
    "fp": "573396a4eb3f6df6c42dd7e91578256f34f2068d6a3f8b87e4ec28fd6248cd73",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "182da88e741dc694"
+    },
+    "changes": []
+   }
   },
   {
    "n": 33,
@@ -373,7 +569,14 @@
    "commit": "8fd47f6ede8d",
    "prev": "a861b7bbc2dc490846637b5afe84a77b7431cde560a1f66c073a3b499258df40",
    "fp": "c4fd5381b4a464abf20e95c9ca2b60ded4968224b786167aaf917727d19a9d72",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-23",
+     "h": "5cd69d681441bf84"
+    },
+    "changes": []
+   }
   },
   {
    "n": 35,
@@ -384,7 +587,14 @@
    "commit": "9d9b819a22ec",
    "prev": "c4fd5381b4a464abf20e95c9ca2b60ded4968224b786167aaf917727d19a9d72",
    "fp": "8159d1cd381d45236d1a41fc1f048086f7b4045fd8540d26a5056a40df266436",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-19",
+     "h": "8ab1b15009c7942f"
+    },
+    "changes": []
+   }
   },
   {
    "n": 36,
@@ -395,7 +605,14 @@
    "commit": "2a9e46f59e99",
    "prev": "8159d1cd381d45236d1a41fc1f048086f7b4045fd8540d26a5056a40df266436",
    "fp": "5bcc895ffd8ccb51d249bf8080149ca3431cc2050d1db7e067524ec6068ae46a",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-23",
+     "h": "0342d71f9e095f16"
+    },
+    "changes": []
+   }
   },
   {
    "n": 37,
@@ -406,7 +623,14 @@
    "commit": "1cbaa468b5c9",
    "prev": "5bcc895ffd8ccb51d249bf8080149ca3431cc2050d1db7e067524ec6068ae46a",
    "fp": "e2f9f710cf8e2daa73b842d2ad71360f483256e77ae8ff215efc1f1edefbc052",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-23",
+     "h": "ec703dc17aad29f9"
+    },
+    "changes": []
+   }
   },
   {
    "n": 38,
@@ -417,7 +641,14 @@
    "commit": "9d9b819a22ec",
    "prev": "e2f9f710cf8e2daa73b842d2ad71360f483256e77ae8ff215efc1f1edefbc052",
    "fp": "ece2151114bf3eb58627d796744119682ce087e9193733232b2cd5bcdcd8940a",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-19",
+     "h": "0e1310a81e677e6f"
+    },
+    "changes": []
+   }
   },
   {
    "n": 39,
@@ -428,7 +659,14 @@
    "commit": "9d9b819a22ec",
    "prev": "ece2151114bf3eb58627d796744119682ce087e9193733232b2cd5bcdcd8940a",
    "fp": "dfe2efc7452370594a8c8089e2f449628ac3aae8598d31c848cc667e89e2e38b",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-19",
+     "h": "7f4a79b6b49a0767"
+    },
+    "changes": []
+   }
   },
   {
    "n": 40,
@@ -439,7 +677,14 @@
    "commit": "9d9b819a22ec",
    "prev": "dfe2efc7452370594a8c8089e2f449628ac3aae8598d31c848cc667e89e2e38b",
    "fp": "f45db1ccfe7ada0e3c32dd9248642da1bf80f33709dfd51f5e9c85b20262a150",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-19",
+     "h": "c4aa9d8117e5a7f4"
+    },
+    "changes": []
+   }
   },
   {
    "n": 41,
@@ -450,7 +695,14 @@
    "commit": "9d9b819a22ec",
    "prev": "f45db1ccfe7ada0e3c32dd9248642da1bf80f33709dfd51f5e9c85b20262a150",
    "fp": "588406b6d80246c4f7addfcdeb0baa6431ef3e9ae52b53a64db6607262feb64e",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-20",
+     "h": "38923878e9d11fd1"
+    },
+    "changes": []
+   }
   },
   {
    "n": 42,
@@ -461,7 +713,14 @@
    "commit": "9d9b819a22ec",
    "prev": "588406b6d80246c4f7addfcdeb0baa6431ef3e9ae52b53a64db6607262feb64e",
    "fp": "bc67162132b960448936b03e703bfaff92379f5f448023f2627067c8cec6f4b4",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-20",
+     "h": "0efb7a0a01479fef"
+    },
+    "changes": []
+   }
   },
   {
    "n": 43,
@@ -472,7 +731,14 @@
    "commit": "80a2691b1705",
    "prev": "bc67162132b960448936b03e703bfaff92379f5f448023f2627067c8cec6f4b4",
    "fp": "2a3d8e5863b35a26e2de18f52453c75589d9394f150dea8ecaf0d99e377c16f4",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-23",
+     "h": "064ff015d01b7b32"
+    },
+    "changes": []
+   }
   },
   {
    "n": 44,
@@ -483,7 +749,14 @@
    "commit": "9d9b819a22ec",
    "prev": "2a3d8e5863b35a26e2de18f52453c75589d9394f150dea8ecaf0d99e377c16f4",
    "fp": "480b723c565984a5f6032eb0e21991c1f3d9481fd3a3860f91b478e5121f4c0e",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-20",
+     "h": "e871fea78913f12d"
+    },
+    "changes": []
+   }
   },
   {
    "n": 45,
@@ -494,7 +767,14 @@
    "commit": "015dcbbf3957",
    "prev": "480b723c565984a5f6032eb0e21991c1f3d9481fd3a3860f91b478e5121f4c0e",
    "fp": "854a907cfcd3780888b036dafd1171f3fcd1d951c11a447860ef60bc79881cfe",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-23",
+     "h": "74d5ba7ab549d787"
+    },
+    "changes": []
+   }
   },
   {
    "n": 46,
@@ -505,7 +785,14 @@
    "commit": "5f007697f2b9",
    "prev": "854a907cfcd3780888b036dafd1171f3fcd1d951c11a447860ef60bc79881cfe",
    "fp": "0eb1767296229700cd73e0d38793f5be1c1ce95abf1cba6b380c06639fd85673",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "47dbb1737165f961"
+    },
+    "changes": []
+   }
   },
   {
    "n": 47,
@@ -516,7 +803,14 @@
    "commit": "e6d8f59b2560",
    "prev": "0eb1767296229700cd73e0d38793f5be1c1ce95abf1cba6b380c06639fd85673",
    "fp": "40b2064cf3d640bf537bfa8843c76faba7a977d9b2d3fef931d293b59d4c121d",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "40fa3058789c677a"
+    },
+    "changes": []
+   }
   },
   {
    "n": 48,
@@ -527,7 +821,14 @@
    "commit": "fd44a58ea8b8",
    "prev": "40b2064cf3d640bf537bfa8843c76faba7a977d9b2d3fef931d293b59d4c121d",
    "fp": "f45f3ce2e36e48f6d4ebface41983d9bd96ebcb96bb81683983fd1f97d0f53f1",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "4f3baa82f2386280"
+    },
+    "changes": []
+   }
   },
   {
    "n": 49,
@@ -538,7 +839,14 @@
    "commit": "81ed8a435aea",
    "prev": "f45f3ce2e36e48f6d4ebface41983d9bd96ebcb96bb81683983fd1f97d0f53f1",
    "fp": "7ac5ca10fcdaf254f682385225b4c959991af95dea8a985a9151f0e161b9b8b9",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "a825db8e4d9faefe"
+    },
+    "changes": []
+   }
   },
   {
    "n": 50,
@@ -549,7 +857,14 @@
    "commit": "d061542b84c8",
    "prev": "7ac5ca10fcdaf254f682385225b4c959991af95dea8a985a9151f0e161b9b8b9",
    "fp": "5278a25572d2b4ed33608cf632d5baa023bca241f0f0b5a37ca797b54c559a0e",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "220d66f1bd086edc"
+    },
+    "changes": []
+   }
   },
   {
    "n": 51,
@@ -560,7 +875,14 @@
    "commit": "389067cd7eb4",
    "prev": "5278a25572d2b4ed33608cf632d5baa023bca241f0f0b5a37ca797b54c559a0e",
    "fp": "b843f33a0d1745d813e2d4b016f2a51ab34d6704818d132f5829b77f00231af3",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-25",
+     "h": "cf7b8aeca6f2298f"
+    },
+    "changes": []
+   }
   },
   {
    "n": 52,
@@ -571,7 +893,14 @@
    "commit": "f6d3162f0362",
    "prev": "b843f33a0d1745d813e2d4b016f2a51ab34d6704818d132f5829b77f00231af3",
    "fp": "2dbb05dd883f081ff8d02a419c7e30c89a8d7c2846b5219a2e98f90932e0d0a3",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-25",
+     "h": "ffb81c0b86ca1e5a"
+    },
+    "changes": []
+   }
   },
   {
    "n": 53,
@@ -582,7 +911,14 @@
    "commit": "952941871f4e",
    "prev": "2dbb05dd883f081ff8d02a419c7e30c89a8d7c2846b5219a2e98f90932e0d0a3",
    "fp": "3c1ff5e7f10acd5cc59485c7db3be52e61bc1ca438400a8cd9a9795ff09c5ecd",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-25",
+     "h": "f7a1a5e8f664bf3b"
+    },
+    "changes": []
+   }
   },
   {
    "n": 54,
@@ -593,7 +929,14 @@
    "commit": "8d19457f418b",
    "prev": "3c1ff5e7f10acd5cc59485c7db3be52e61bc1ca438400a8cd9a9795ff09c5ecd",
    "fp": "6d040cd9ebc784a56ed08128097aebbed542f2776362b256c2c90b795a46e468",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-25",
+     "h": "c6e45747cf36439c"
+    },
+    "changes": []
+   }
   },
   {
    "n": 55,
@@ -604,7 +947,14 @@
    "commit": "df1f61c091f3",
    "prev": "6d040cd9ebc784a56ed08128097aebbed542f2776362b256c2c90b795a46e468",
    "fp": "1c312fc89ca38bca6d250aa677e0171b5c5cbb41dcc493e7cd1a564cbcdf0993",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-25",
+     "h": "e30b4eea922f4d0f"
+    },
+    "changes": []
+   }
   },
   {
    "n": 56,
@@ -615,7 +965,14 @@
    "commit": "6a9eb9fd5ccc",
    "prev": "1c312fc89ca38bca6d250aa677e0171b5c5cbb41dcc493e7cd1a564cbcdf0993",
    "fp": "c0c944b1dccbb9da8d247938c5592ffffcc57b586f4819e7cd3f00f76e1d3cad",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-26",
+     "h": "143634f14510d9b3"
+    },
+    "changes": []
+   }
   },
   {
    "n": 57,
@@ -626,7 +983,14 @@
    "commit": "f3be68e8727e",
    "prev": "c0c944b1dccbb9da8d247938c5592ffffcc57b586f4819e7cd3f00f76e1d3cad",
    "fp": "11de5c442590bbb1ad55210137e32fa54d6fec67b37a1ea21de8549d63aa5e74",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-26",
+     "h": "a9d1ff6b3b643b5b"
+    },
+    "changes": []
+   }
   },
   {
    "n": 58,
@@ -637,7 +1001,14 @@
    "commit": "bc81122b4ca3",
    "prev": "11de5c442590bbb1ad55210137e32fa54d6fec67b37a1ea21de8549d63aa5e74",
    "fp": "94e2a6cd144a05a852b48a7637f7d6042c28c20545f4769a2225bc650e83947e",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-26",
+     "h": "7f29f08aa182938a"
+    },
+    "changes": []
+   }
   },
   {
    "n": 59,
@@ -648,7 +1019,14 @@
    "commit": "ac14a28b5ecd",
    "prev": "94e2a6cd144a05a852b48a7637f7d6042c28c20545f4769a2225bc650e83947e",
    "fp": "2c03b79ae22711031dbdcf67376f3bb5c20954aff0aeb8c8eb07f9887ced3c9c",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-26",
+     "h": "6644c2298a1cc1c3"
+    },
+    "changes": []
+   }
   },
   {
    "n": 60,
@@ -659,7 +1037,14 @@
    "commit": "284302ecc33f",
    "prev": "2c03b79ae22711031dbdcf67376f3bb5c20954aff0aeb8c8eb07f9887ced3c9c",
    "fp": "1e5db3b244f17722d98d1264a1464767429acb862092802820a73c7b3b4614b0",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-26",
+     "h": "2bc72c5c1af0a505"
+    },
+    "changes": []
+   }
   },
   {
    "n": 61,
@@ -670,7 +1055,14 @@
    "commit": "8d166afb5a81",
    "prev": "1e5db3b244f17722d98d1264a1464767429acb862092802820a73c7b3b4614b0",
    "fp": "93383f8e25b58f1f20686f8a09b703b22e6face8f3a8a0b4cca1bf18524e8280",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-27",
+     "h": "64fdebc7946595be"
+    },
+    "changes": []
+   }
   },
   {
    "n": 62,
@@ -681,7 +1073,14 @@
    "commit": "cd167ae17da2",
    "prev": "93383f8e25b58f1f20686f8a09b703b22e6face8f3a8a0b4cca1bf18524e8280",
    "fp": "e6943f3d1e2cfccfa0500d27969c20c3f68949edd31af3f1dce0bf7d1025797e",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-27",
+     "h": "62a3ec1d35f027f6"
+    },
+    "changes": []
+   }
   },
   {
    "n": 63,
@@ -692,7 +1091,14 @@
    "commit": "360a5dd8ee16",
    "prev": "e6943f3d1e2cfccfa0500d27969c20c3f68949edd31af3f1dce0bf7d1025797e",
    "fp": "f6e0b85d236c444765efab0dd3a78cbd2cbd9bd65e427a36a6f2155ecc4cc33e",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-27",
+     "h": "fa0b1876b632e157"
+    },
+    "changes": []
+   }
   },
   {
    "n": 64,
@@ -703,7 +1109,14 @@
    "commit": "663303886135",
    "prev": "f6e0b85d236c444765efab0dd3a78cbd2cbd9bd65e427a36a6f2155ecc4cc33e",
    "fp": "90b66cf8e61c199c04d3442395cf93b8bb478ff7ba12dfc022a0697dc617d51d",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-27",
+     "h": "ec6d84bfa5892889"
+    },
+    "changes": []
+   }
   },
   {
    "n": 65,
@@ -714,7 +1127,14 @@
    "commit": "a34c11c8ba97",
    "prev": "90b66cf8e61c199c04d3442395cf93b8bb478ff7ba12dfc022a0697dc617d51d",
    "fp": "c3e53b8bfe4301e0ddadbbd8d8fb7579f0537786a126d28d986fd2e747c8aeb6",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-27",
+     "h": "a7d465b7dc971770"
+    },
+    "changes": []
+   }
   },
   {
    "n": 66,
@@ -725,7 +1145,14 @@
    "commit": "ef0672e4e920",
    "prev": "c3e53b8bfe4301e0ddadbbd8d8fb7579f0537786a126d28d986fd2e747c8aeb6",
    "fp": "cb1e8024d09afa7f7e04f027497b786de80fb6ab40897c9a9fe6c859609010df",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-28",
+     "h": "4ce99090082dde5b"
+    },
+    "changes": []
+   }
   },
   {
    "n": 67,
@@ -736,7 +1163,14 @@
    "commit": "f402f692b3f0",
    "prev": "cb1e8024d09afa7f7e04f027497b786de80fb6ab40897c9a9fe6c859609010df",
    "fp": "a5ce05696fb879702b0624f47fac610e127ace30b281e370e272ef0028f6a556",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-28",
+     "h": "ed4f61a471fe4dc4"
+    },
+    "changes": []
+   }
   },
   {
    "n": 68,
@@ -747,7 +1181,14 @@
    "commit": "961e9d783467",
    "prev": "a5ce05696fb879702b0624f47fac610e127ace30b281e370e272ef0028f6a556",
    "fp": "e9dca58495a41bde0144e11da549c28e13f438ef9047e30304cba58041f63b39",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-28",
+     "h": "387700cb0b845f01"
+    },
+    "changes": []
+   }
   },
   {
    "n": 69,
@@ -758,7 +1199,14 @@
    "commit": "16549455b9b2",
    "prev": "e9dca58495a41bde0144e11da549c28e13f438ef9047e30304cba58041f63b39",
    "fp": "8d825209be2013a31655e0b76f70e073b1c58d08f4a60805c81cc19e19d02ce0",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-28",
+     "h": "f32881ea5c8e7e00"
+    },
+    "changes": []
+   }
   },
   {
    "n": 70,
@@ -769,7 +1217,14 @@
    "commit": "c2fbcdeda899",
    "prev": "8d825209be2013a31655e0b76f70e073b1c58d08f4a60805c81cc19e19d02ce0",
    "fp": "82f8e2a70dcc28270e4dc0884616d69ea79b6f8d47dcf42ddcd88826da45ed27",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "61a7cc25dfb98298"
+    },
+    "changes": []
+   }
   },
   {
    "n": 71,
@@ -791,7 +1246,1310 @@
    "commit": "4081c10703e3",
    "prev": "2e31dd93a16c2c8462bde7e51e6ce73c8c898cbd568f834af00ffc28b8ef5a42",
    "fp": "d2e6e6f68ecb8ed02c51d4ee2b6867519e979df0ed12f9a052fb3ffde400c8b8",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "99617d6e0dd58a84"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 73,
+   "id": "2026-12-11-jp-20s-mens-eyebrow-salon",
+   "title": "일본 20대 남자 10명 중 1명은 '눈썹 살롱'에 간다 — 남성 눈썹 시장 1년 새 46% 성장",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-11",
+   "prev": "d2e6e6f68ecb8ed02c51d4ee2b6867519e979df0ed12f9a052fb3ffde400c8b8",
+   "fp": "5015aef9f81f6f9c68ef20463581c23dda746d8c1c4b70b2d0422e4ef0d50674",
    "changes": []
+  },
+  {
+   "n": 74,
+   "id": "2026-12-11-cn-20s-youth-night-school",
+   "title": "중국 20대의 퇴근 후는 '청년 야학' — 상하이 수업 143개가 1분 만에 마감",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-11",
+   "prev": "5015aef9f81f6f9c68ef20463581c23dda746d8c1c4b70b2d0422e4ef0d50674",
+   "fp": "dc5f38a1f96749a6b7de1e97d7c0149737b7a7c9e2b4353e1f2d3026a1d4ddc7",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-28",
+     "h": "883135f94720cc41"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 75,
+   "id": "2026-12-12-th-20s-yadom-inhaler",
+   "title": "태국 20대의 주머니 속 '야돔' — 아픈 사람 약이 패션 소품이 됐다",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-12",
+   "prev": "dc5f38a1f96749a6b7de1e97d7c0149737b7a7c9e2b4353e1f2d3026a1d4ddc7",
+   "fp": "737539f58a678ed8771c71d450acacf59fed17b2637c113467b195e281916bf5",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "c4343f4a699f7158"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 76,
+   "id": "2026-12-12-us-30s-direct-primary-care",
+   "title": "미국 젊은 가족은 주치의를 '구독'한다 — 월 185달러, 환자 1년 새 39% 증가",
+   "eta": "2028 이후",
+   "sealed": "2026-12-12",
+   "prev": "737539f58a678ed8771c71d450acacf59fed17b2637c113467b195e281916bf5",
+   "fp": "a51844bb02603e2644871377fe05ef35988a21eb13d756f18157ae7b669dcb46",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "cc2f63fb4e45dc6c"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 77,
+   "id": "2026-12-12-eu-30s-pharmacy-first",
+   "title": "영국 30대 엄마는 아이 귓병에 병원 대신 약국에 간다 — 약사 처방 775만 건",
+   "eta": "2028 이후",
+   "sealed": "2026-12-12",
+   "prev": "a51844bb02603e2644871377fe05ef35988a21eb13d756f18157ae7b669dcb46",
+   "fp": "9be7ae3a3ca6df8b98d93676284fa7fd7d6db99bfe05a949dd67c7a7e9cf9d59",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "788781d4358d48fa"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 78,
+   "id": "2026-12-12-jp-30s-kanzen-meshi",
+   "title": "일본 30대 직장인의 점심 '완전 영양 컵밥' — 33가지 영양소 6,500만 식",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-12",
+   "prev": "9be7ae3a3ca6df8b98d93676284fa7fd7d6db99bfe05a949dd67c7a7e9cf9d59",
+   "fp": "6518344e7ba60c8491a91b8a2ef7ec5b5a9c84272d26e1ee64e7fe5cd6a001e7",
+   "changes": []
+  },
+  {
+   "n": 79,
+   "id": "2026-12-12-cn-30s-home-chef-service",
+   "title": "중국 30대 맞벌이는 명절 밥상을 '출장 요리사'에게 맡긴다 — 찬성 67.2%",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-12",
+   "prev": "6518344e7ba60c8491a91b8a2ef7ec5b5a9c84272d26e1ee64e7fe5cd6a001e7",
+   "fp": "beee9f143fd9d65932caa05b6bcb421e37c926d28a0b775a609fbfa348622d60",
+   "changes": []
+  },
+  {
+   "n": 80,
+   "id": "2026-12-13-tw-30s-vietnamese-hair-wash",
+   "title": "대만 직장인 여성은 퇴근 후 머리 감으러 간다 — '베트남식 머리 감기' 5~6일에 한 곳 개업",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-13",
+   "prev": "beee9f143fd9d65932caa05b6bcb421e37c926d28a0b775a609fbfa348622d60",
+   "fp": "7c444be5f7f1da82b2722dd016bee9eaf873556d78f444d2398e7d081653217e",
+   "changes": []
+  },
+  {
+   "n": 81,
+   "id": "2026-12-13-us-50s-rucking-weighted-walk",
+   "title": "미국 40~50대는 배낭에 무게를 넣고 걷는다 — '러킹' 조끼 판매 1년 새 50% 증가",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-13",
+   "prev": "7c444be5f7f1da82b2722dd016bee9eaf873556d78f444d2398e7d081653217e",
+   "fp": "c958eecf0afdeaab75070da7940073a5573d75702785bddab15d243ebc42f1f2",
+   "changes": []
+  },
+  {
+   "n": 82,
+   "id": "2026-12-13-eu-50s-uk-menopause-cafe",
+   "title": "영국 50대 여성은 케이크 앞에서 갱년기를 말한다 — 동네 카페 '메노포즈 카페' 15개월에 738회",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-13",
+   "prev": "c958eecf0afdeaab75070da7940073a5573d75702785bddab15d243ebc42f1f2",
+   "fp": "7bfa6b88f2c610189a0b1af893564bbcef314778dc89184f775d66ab9a2eb994",
+   "changes": []
+  },
+  {
+   "n": 83,
+   "id": "2026-12-13-jp-50s-resort-baito-senior",
+   "title": "일본 50대는 온천 여관에 일하러 떠난다 — 숙식 제공 '리조트 바이트' 2년 새 4배",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-13",
+   "prev": "7bfa6b88f2c610189a0b1af893564bbcef314778dc89184f775d66ab9a2eb994",
+   "fp": "e9fdb92614af77e1ece1bd5d540ce4b80b9530ad18f6c4130578e801221c1838",
+   "changes": []
+  },
+  {
+   "n": 84,
+   "id": "2026-12-13-cn-50s-baduanjin-office-standard",
+   "title": "중국 50대 공원 체조 '팔단금'이 사무실로 갔다 — 태극권 인구 7,858만 명",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-13",
+   "prev": "e9fdb92614af77e1ece1bd5d540ce4b80b9530ad18f6c4130578e801221c1838",
+   "fp": "f43445dc13272214739ff26c0c051621df56a7c74cf4211ef6fe5049512c9b1e",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-30",
+     "h": "54330b2a633bd0e0"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 85,
+   "id": "2026-12-14-au-50s-mens-table-dinner",
+   "title": "호주 50대 남자들은 매달 같은 펍 식탁에 앉는다 — '멘즈 테이블' 300곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-14",
+   "prev": "f43445dc13272214739ff26c0c051621df56a7c74cf4211ef6fe5049512c9b1e",
+   "fp": "ba3008b43590d08be7d6badaf81633ae28d4b76dbfb3f13255e8c1ef50b28fbf",
+   "changes": []
+  },
+  {
+   "n": 86,
+   "id": "2026-12-14-us-60s-senior-move-manager",
+   "title": "미국 70대는 이사를 '매니저'에게 맡긴다 — 시니어 이사 매니저 회사 1,000곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-14",
+   "prev": "ba3008b43590d08be7d6badaf81633ae28d4b76dbfb3f13255e8c1ef50b28fbf",
+   "fp": "58193deb68f81e3224b3f19a5747bee5a7a35d65444bde6cd603d16b24ea95f0",
+   "changes": []
+  },
+  {
+   "n": 87,
+   "id": "2026-12-14-eu-60s-uk-walking-football",
+   "title": "영국 60대는 '뛰지 않는 축구'를 한다 — 워킹 풋볼, FA컵에 400팀 넘게",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-14",
+   "prev": "58193deb68f81e3224b3f19a5747bee5a7a35d65444bde6cd603d16b24ea95f0",
+   "fp": "efe0f8d95e8c368bca25e0317b0d32ea4c932ece127ae619b84d1ea6b3412593",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-15",
+     "h": "b19d631bf2556cfb"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 88,
+   "id": "2026-12-14-jp-60s-mimoto-hosho-lifetime-support",
+   "title": "일본 독거노인은 '보증인'을 돈 주고 둔다 — 입원부터 장례까지 종신 서포트 412곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-14",
+   "prev": "efe0f8d95e8c368bca25e0317b0d32ea4c932ece127ae619b84d1ea6b3412593",
+   "fp": "e5d7774bbc1255854b5eefe2dc93b66e3ca3ca3187c3dcc780f9e05c87b932a1",
+   "changes": []
+  },
+  {
+   "n": 89,
+   "id": "2026-12-14-cn-60s-snowbird-retirement",
+   "title": "중국 60대는 겨울이면 남쪽에 가서 산다 — '철새 노인' 연인원 8,400만",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-14",
+   "prev": "e5d7774bbc1255854b5eefe2dc93b66e3ca3ca3187c3dcc780f9e05c87b932a1",
+   "fp": "46164efcd4f6f437aa890dee3b0bcc26fe3dfb10a19dcfa6679383caac69bf41",
+   "changes": []
+  },
+  {
+   "n": 90,
+   "id": "2026-12-15-tw-60s-vocational-school-senior-men-class",
+   "title": "대만 60대 남자는 공고 실습실에서 드론을 배운다 — 남자 수강생 3할에서 7할로",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-15",
+   "prev": "46164efcd4f6f437aa890dee3b0bcc26fe3dfb10a19dcfa6679383caac69bf41",
+   "fp": "128775c1175130abb564d013f47bc98844a237f2683def3da6b757fca05fd9a6",
+   "changes": []
+  },
+  {
+   "n": 91,
+   "id": "2026-12-15-us-infants-sensory-friendly-quiet-hours",
+   "title": "미국 월마트는 아침 2시간 불을 낮춘다 — 감각 예민한 아이를 위한 '조용한 시간'",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-15",
+   "prev": "128775c1175130abb564d013f47bc98844a237f2683def3da6b757fca05fd9a6",
+   "fp": "9fc79a69350c0d872f39cf276407fd3cf8fc3024926ba415e97b1a7c503f56b3",
+   "changes": []
+  },
+  {
+   "n": 92,
+   "id": "2026-12-15-eu-infants-uk-junior-parkrun",
+   "title": "영국 아이들은 매주 공원에서 2km를 달린다 — 무료 '주니어 파크런' 300만 번",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-15",
+   "prev": "9fc79a69350c0d872f39cf276407fd3cf8fc3024926ba415e97b1a7c503f56b3",
+   "fp": "d52c88a900969dcd6a6021f4231b78b93bbbf41431ccee22cad590b0050bcc82",
+   "changes": []
+  },
+  {
+   "n": 93,
+   "id": "2026-12-15-jp-infants-okuchi-pokan-lip-seal",
+   "title": "일본 아이 셋 중 하나는 입이 벌어져 있다 — 치과 '입 다물기 관리' 3년 새 3.6배",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-15",
+   "prev": "d52c88a900969dcd6a6021f4231b78b93bbbf41431ccee22cad590b0050bcc82",
+   "fp": "ea90f03bec6b46c81159244c6f48447a0c7e8de73024d0eb92e1da1999b9c559",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-15",
+     "h": "7889d22a3686a803"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 94,
+   "id": "2026-12-15-cn-infants-hyperopia-reserve-outdoor-2h",
+   "title": "중국 유치원은 바깥놀이 2시간 의무 — 두 돌부터 '원시 저축' 재는 근시 예방",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-15",
+   "prev": "ea90f03bec6b46c81159244c6f48447a0c7e8de73024d0eb92e1da1999b9c559",
+   "fp": "44a828d9ed6c8db0cd1ca833137155fb8f5f447b4a6d7a7a17a19053b7d723ee",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-15",
+     "h": "07f732e8c95a9640"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 95,
+   "id": "2026-12-16-au-infants-sleep-school-parenting-centre",
+   "title": "호주 아기 부모는 간호사와 4박 '수면 스쿨'에 들어간다 — 센터 9곳 신축 중",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-16",
+   "prev": "44a828d9ed6c8db0cd1ca833137155fb8f5f447b4a6d7a7a17a19053b7d723ee",
+   "fp": "2d363041efd6c67ede908ae27cb00a21e2bf7359a2ccc39b4ae7a708d5e7ef7e",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-16",
+     "h": "c84e8c26e60be603"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 96,
+   "id": "2026-12-16-us-teens-girls-flag-football",
+   "title": "미국 여고생 10만 명의 '플래그풋볼' — 3년 새 4배, NFL이 미는 여학생 종목",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-16",
+   "prev": "2d363041efd6c67ede908ae27cb00a21e2bf7359a2ccc39b4ae7a708d5e7ef7e",
+   "fp": "7a016d047d2c25ac0ac717e375ddac191495d9f29443dba4cb6e1f225f60fc2c",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-16",
+     "h": "6fff67bea4be7aba"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 97,
+   "id": "2026-12-16-eu-teens-netherlands-ebike-fatbike",
+   "title": "네덜란드 10대 자전거 셋 중 하나는 전기 — 4년 새 11%→29%, 넷 중 하나는 '팻바이크'",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-16",
+   "prev": "7a016d047d2c25ac0ac717e375ddac191495d9f29443dba4cb6e1f225f60fc2c",
+   "fp": "38f6a7ebddd791b24c98c3aa844c19b325854bbe365f33093a102447cb7b8868",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-16",
+     "h": "6084ae554399e54e"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 98,
+   "id": "2026-12-16-jp-teens-tsushinsei-online-high-school",
+   "title": "일본 고교생 10명 중 1명은 학교 안 가는 '통신제 고교' — 31만 명, 역대 최다",
+   "eta": "2028 이후",
+   "sealed": "2026-12-16",
+   "prev": "38f6a7ebddd791b24c98c3aa844c19b325854bbe365f33093a102447cb7b8868",
+   "fp": "701cb3d018b1de8440fa98adf6a1b5af8e30d73bec17f49276c24c4addea96e7",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-16",
+     "h": "0137913fc9565990"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 99,
+   "id": "2026-12-17-cn-teens-zhongkao-pe-cram-school",
+   "title": "중국 중3은 체육도 학원에 간다 — 고입 체육 100점, 시장 2,531억 위안",
+   "eta": "2028 이후",
+   "sealed": "2026-12-17",
+   "prev": "701cb3d018b1de8440fa98adf6a1b5af8e30d73bec17f49276c24c4addea96e7",
+   "fp": "199f2cf1dfdd27489b8896a118cee7e2072c2cafd1731f31462641f2fd3b3ba5",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-17",
+     "h": "247a95535c6e9f3d"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 100,
+   "id": "2026-12-17-tw-teens-black-panther-flag-club-baseball",
+   "title": "대만 고교생 4,000명이 야구부 아닌데 전국대회 나간다 — 215팀 '흑표기'",
+   "eta": "2028 이후",
+   "sealed": "2026-12-17",
+   "prev": "199f2cf1dfdd27489b8896a118cee7e2072c2cafd1731f31462641f2fd3b3ba5",
+   "fp": "b2f4907dff8636960db17640e04018c3e360e071f82107d7af3217ac0f0d5ea4",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-17",
+     "h": "778573761c43a8e3"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 101,
+   "id": "2026-12-17-us-20s-line-dancing-bar-nights",
+   "title": "미국 20대는 목요일 밤 술집에서 라인댄스를 춘다 — 1년 새 행사 165% 증가",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-17",
+   "prev": "b2f4907dff8636960db17640e04018c3e360e071f82107d7af3217ac0f0d5ea4",
+   "fp": "e7fda8082b0c0741dcfd6fd833c306c6c1a1af5b2f9020cc63b90f5ae4929459",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-17",
+     "h": "b9a1406d67823bb2"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 102,
+   "id": "2026-12-17-eu-20s-finland-disc-golf",
+   "title": "핀란드 20대는 공원에서 원반으로 골프를 친다 — 공짜 디스크골프 코스 1,118곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-17",
+   "prev": "e7fda8082b0c0741dcfd6fd833c306c6c1a1af5b2f9020cc63b90f5ae4929459",
+   "fp": "b0ae61b4fa3e215020a0c4aedb210fba35b1f71a48bd8169e2bc6e1ebaa88ae5",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-17",
+     "h": "19a8d4bbcce4fc01"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 103,
+   "id": "2026-12-18-jp-20s-mens-nail-care",
+   "title": "일본 20대 남자 네일샵 이용률 10.3% — 받는 건 색이 아니라 '손톱 관리'",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-18",
+   "prev": "b0ae61b4fa3e215020a0c4aedb210fba35b1f71a48bd8169e2bc6e1ebaa88ae5",
+   "fp": "3521bfcb9e10f8a1ccddd2e34de1eb69914339a6f4c994c23c586942b537bfb9",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "62925b2fab41c1ba"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 104,
+   "id": "2026-12-18-cn-20s-pindou-bead-cafe",
+   "title": "중국 20대는 카페에서 구슬을 다린다 — '펄러비즈 체험관' 정저우에만 3,700곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-18",
+   "prev": "3521bfcb9e10f8a1ccddd2e34de1eb69914339a6f4c994c23c586942b537bfb9",
+   "fp": "52d2864651af202e7f46fbeb33e2931eca64c36a73b2c204dd15f7be2a36356d",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "5046c8ca8bd4e37c"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 105,
+   "id": "2026-12-18-th-20s-specialty-thai-tea",
+   "title": "태국 20대는 85밧 '스페셜티 타이티'를 마신다 — 전문점 3년 새 205% 증가",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-18",
+   "prev": "52d2864651af202e7f46fbeb33e2931eca64c36a73b2c204dd15f7be2a36356d",
+   "fp": "38af88deae487db406dece88b1baecb046877020cc5ff85498ea63e99a59620c",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "3fbba82702cc5d1c"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 106,
+   "id": "2026-12-18-us-30s-facial-studio-membership",
+   "title": "미국 30대는 피부관리를 '월 회원권'으로 받는다 — 40분 페이셜 체인 67곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-18",
+   "prev": "38af88deae487db406dece88b1baecb046877020cc5ff85498ea63e99a59620c",
+   "fp": "64e052b30553af18f96e9446c017fde6a6851f119a9961ee964a46f785c7a596",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "ebb9f2efe7dad951"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 107,
+   "id": "2026-12-18-eu-30s-germany-mutter-kind-kur",
+   "title": "독일 30대 엄마는 아이와 3주 요양 간다 — 보험이 내는 '엄마·아이 쿠어' 5만 명",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-18",
+   "prev": "64e052b30553af18f96e9446c017fde6a6851f119a9961ee964a46f785c7a596",
+   "fp": "f678fdbe1b72e841a6fcac8b14e3a1d20475a32c2fc455eb8299b06d566e4730",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-18",
+     "h": "b0f0245afeae169b"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 108,
+   "id": "2026-12-19-jp-30s-gibier-venison",
+   "title": "일본 30대 식탁에 오른 야생 사슴고기 — '지비에' 3,155t, 역대 최대",
+   "eta": "2028 이후",
+   "sealed": "2026-12-19",
+   "prev": "f678fdbe1b72e841a6fcac8b14e3a1d20475a32c2fc455eb8299b06d566e4730",
+   "fp": "20090346a624a0fc82297bcacc94b3a66494469409407b05c5143c98b23fcaef",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-19",
+     "h": "141ab4a3615f30e4"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 109,
+   "id": "2026-12-19-cn-30s-jiangxi-xiaochao",
+   "title": "중국 30대 직장인의 점심 '장시 샤오차오' — 눈앞에서 볶아 주는 50위안 집밥, 가게 2만 곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-19",
+   "prev": "20090346a624a0fc82297bcacc94b3a66494469409407b05c5143c98b23fcaef",
+   "fp": "faf3ea334a1a1bf908b8280387d72237122472144c4d4331f0b47aa947b5af60",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-19",
+     "h": "33462225a2d137d6"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 110,
+   "id": "2026-12-19-au-30s-paddock-cabins",
+   "title": "호주 30대의 주말은 농장 구석 오두막 — 땅 주인은 한 채에 연 2만 5천 달러",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-19",
+   "prev": "faf3ea334a1a1bf908b8280387d72237122472144c4d4331f0b47aa947b5af60",
+   "fp": "d590193f729470d72c4f36a57d283505ceed0aa4492a890b8863bb59fa6d343b",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-19",
+     "h": "07e0f2d2f549f556"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 111,
+   "id": "2026-12-19-us-50s-creatine-midlife-women",
+   "title": "미국 40~50대 여성 장바구니에 '크레아틴' — 판매 1년 새 72% 증가",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-19",
+   "prev": "d590193f729470d72c4f36a57d283505ceed0aa4492a890b8863bb59fa6d343b",
+   "fp": "f3ff8bc617f92e88b9517d6cfd6be74e3721a552061cfb153f4628a96fc9d7fe",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-19",
+     "h": "242eb6d467f51185"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 112,
+   "id": "2026-12-20-eu-50s-insurance-paid-prevention-courses",
+   "title": "독일 50대의 요가 수업료는 건강보험이 낸다 — 예방 강좌 189만 건, 1년 새 17%",
+   "eta": "2028 이후",
+   "sealed": "2026-12-20",
+   "prev": "f3ff8bc617f92e88b9517d6cfd6be74e3721a552061cfb153f4628a96fc9d7fe",
+   "fp": "81f86f3edea6f01960de19417f9f3b7e6fb894b942ba925340ae60bb3bfeae28",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-20",
+     "h": "6e13caeaeea0f9a2"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 113,
+   "id": "2026-12-20-jp-50s-business-carer-support",
+   "title": "일본 40~50대는 부모 간병 상담을 회사에서 받는다 — '비즈니스 케어러' 2030년 318만 명",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-20",
+   "prev": "81f86f3edea6f01960de19417f9f3b7e6fb894b942ba925340ae60bb3bfeae28",
+   "fp": "4dba489897b533ea17243fcc0097363c366fb53dab30aa85c59b8fdfe6d605a2",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-20",
+     "h": "04f524d3110ddad5"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 114,
+   "id": "2026-12-20-cn-50s-app-booked-home-nurse",
+   "title": "중국 40~50대는 고향 부모의 주사를 앱으로 시킨다 — '왕웨 간호사' 30만 명",
+   "eta": "2028 이후",
+   "sealed": "2026-12-20",
+   "prev": "4dba489897b533ea17243fcc0097363c366fb53dab30aa85c59b8fdfe6d605a2",
+   "fp": "5da799d3a652330f92ef24ec079cd8f3ed2526aef6f035bcf4e6349d6ad6049d",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-20",
+     "h": "3da3138cf10f8a50"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 115,
+   "id": "2026-12-20-au-50s-parkrun-saturday-5k",
+   "title": "호주 40~50대 토요일 아침은 공원 5km '파크런' — 매주 5만 명, 참가비 0원",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-20",
+   "prev": "5da799d3a652330f92ef24ec079cd8f3ed2526aef6f035bcf4e6349d6ad6049d",
+   "fp": "3e51b00379e8d6054c0bd01b3468171b78e433fabcacd7be0756f2d4b4b445a4",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-20",
+     "h": "c1bae46f8857da62"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 116,
+   "id": "2026-12-21-us-60s-end-of-life-doula",
+   "title": "미국 노인은 임종 곁에 '데스 둘라'를 둔다 — 비의료 동행인 5년 새 여섯 배",
+   "eta": "2028 이후",
+   "sealed": "2026-12-21",
+   "prev": "3e51b00379e8d6054c0bd01b3468171b78e433fabcacd7be0756f2d4b4b445a4",
+   "fp": "172ca7bcba5810061201c58bc37ff08a80980f8d4323d3234f938ffd95db37a5",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "af5ccac9d1ac3cc0"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 117,
+   "id": "2026-12-21-eu-60s-nl-grandparents-eat-free-table",
+   "title": "네덜란드 70대는 손주와 식당 가면 밥값 공짜 — '둘을 위한 식탁' 한 해 25곳→100곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-21",
+   "prev": "172ca7bcba5810061201c58bc37ff08a80980f8d4323d3234f938ffd95db37a5",
+   "fp": "ad44f79b744452449b46a7c81d3371511639625cdafe57a870bd943dddba8816",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "b6f3e710b01283b0"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 118,
+   "id": "2026-12-21-jp-60s-oral-hypofunction-check",
+   "title": "일본 치과는 65세 이상의 '씹는 힘'을 잰다 — '구강 기능 저하증' 관리 3년 새 2.7배",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-21",
+   "prev": "ad44f79b744452449b46a7c81d3371511639625cdafe57a870bd943dddba8816",
+   "fp": "19adfa580230841e218d2af37ece481ea5c56c71f97343a8a5d751fa8538a368",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "b8fd608204470750"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 119,
+   "id": "2026-12-21-cn-60s-weekday-hotel-silver-club",
+   "title": "중국 60대는 월요일에 호텔 간다 — 은발족 65%가 주중 투숙, 평일 여행 38% 더",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-21",
+   "prev": "19adfa580230841e218d2af37ece481ea5c56c71f97343a8a5d751fa8538a368",
+   "fp": "cd2ccedc52096c2d1dd23026a20c3a7e5b789f84bad021b6e1cbffb16c091d05",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "8159ae5d69d22c10"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 120,
+   "id": "2026-12-21-th-60s-age-tiered-senior-discount",
+   "title": "태국 식당은 80대에게 90%를 깎아 준다 — 60대 30%, 70대 50% '나이 할인'",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-21",
+   "prev": "cd2ccedc52096c2d1dd23026a20c3a7e5b789f84bad021b6e1cbffb16c091d05",
+   "fp": "1ec041c443ea6add720f21edba7818ff968e74d1b8b81e69800b3eda53e8260c",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-21",
+     "h": "1e3864d172b08dc8"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 121,
+   "id": "2026-12-22-us-infants-early-allergen-intro",
+   "title": "미국 아기는 생후 4개월에 땅콩을 먹는다 — 땅콩 알레르기 0.79%→0.45%",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-22",
+   "prev": "1ec041c443ea6add720f21edba7818ff968e74d1b8b81e69800b3eda53e8260c",
+   "fp": "d3b966b2333c3dbabaaae657512bb1898c191a11b37afd71bd49a39021138e3e",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-22",
+     "h": "fc21834885087ed3"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 122,
+   "id": "2026-12-22-eu-infants-sweden-fritidsbanken-gear-library",
+   "title": "스웨덴 아이는 스키·스케이트를 '도서관'에서 빌린다 — 한 해 220만 건",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-22",
+   "prev": "d3b966b2333c3dbabaaae657512bb1898c191a11b37afd71bd49a39021138e3e",
+   "fp": "f0d813738ef1ac4adee5f916f438bd685b228392b839ef3730c8cfa3905188c1",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-22",
+     "h": "3d956af93d2e7d2f"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 123,
+   "id": "2026-12-22-jp-infants-gokko-land-job-app",
+   "title": "일본 아이의 직업체험은 앱에서 — 기업이 돈 내고 아이는 공짜, '곳코랜드' 1,000만 다운로드",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-22",
+   "prev": "f0d813738ef1ac4adee5f916f438bd685b228392b839ef3730c8cfa3905188c1",
+   "fp": "4367585898b2ad6b6cea1a426733c6419e959bd31397d2dc005dc114b4fb3a7a",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-22",
+     "h": "611cf5a7c3f7ff60"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 124,
+   "id": "2026-12-23-cn-infants-chain-kids-meal",
+   "title": "중국 식당 체인은 '어린이 세트'로 가족을 모은다 — 시베이 한 해 2,000만 그릇",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-23",
+   "prev": "4367585898b2ad6b6cea1a426733c6419e959bd31397d2dc005dc114b4fb3a7a",
+   "fp": "2845aaf00952970bb79c72f1ecfbd2a880f76c4623a9346a19aa817b0163080f",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-23",
+     "h": "6dbb7f6e8664825b"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 125,
+   "id": "2026-12-23-tw-infants-little-store-manager-camp",
+   "title": "대만 아이는 맥도날드 매장에서 유니폼 입고 일한다 — 988元 '꼬마 점장 캠프', 열리자마자 앱 마비",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-23",
+   "prev": "2845aaf00952970bb79c72f1ecfbd2a880f76c4623a9346a19aa817b0163080f",
+   "fp": "f026688b8ed6d86dbc6fc360117c19a0dd1c8ebef8651a63f8ff8e7e61e371b1",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-23",
+     "h": "2fbb8d72b86afe80"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 126,
+   "id": "2026-12-23-us-teens-high-school-bass-fishing-team",
+   "title": "미국 고교생은 학교 대표로 낚시 대회에 나간다 — 일리노이 329개교 '낚시부'",
+   "eta": "2028 이후",
+   "sealed": "2026-12-23",
+   "prev": "f026688b8ed6d86dbc6fc360117c19a0dd1c8ebef8651a63f8ff8e7e61e371b1",
+   "fp": "21b85aa215c33dabf03adcefa74fdf4385da6fd3e5badb829b2b66874d6f1af7",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-23",
+     "h": "6d052a2feb8d1150"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 127,
+   "id": "2026-12-23-eu-teens-netherlands-teen-part-time-job",
+   "title": "네덜란드 15살은 방과 후 슈퍼 선반을 채운다 — 15·16세 10명 중 6명이 알바",
+   "eta": "2028 이후",
+   "sealed": "2026-12-23",
+   "prev": "21b85aa215c33dabf03adcefa74fdf4385da6fd3e5badb829b2b66874d6f1af7",
+   "fp": "613e284743c10e4018a8a9dc97f23bb420d417f8da8e25363dc9f58a692bb90b",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-23",
+     "h": "0bc27e6f3f7325a4"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 128,
+   "id": "2026-12-24-jp-teens-nadesori-first-razor-kids",
+   "title": "일본 10~15세의 첫 면도기 '나데소리' — 5명 중 1명은 부모 것 몰래 썼다",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-24",
+   "prev": "613e284743c10e4018a8a9dc97f23bb420d417f8da8e25363dc9f58a692bb90b",
+   "fp": "af084e2a0bec7527c7da5bf63089757a77051ef0cb0a8faa8d4773f9e8fc3d71",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "bfb44e1b5a86d950"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 129,
+   "id": "2026-12-24-cn-teens-bulk-snack-discount-store",
+   "title": "중국 중학생 하굣길은 '간식 할인 가게' — 슈퍼보다 1/4 싸게, 2만 2천 곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-24",
+   "prev": "af084e2a0bec7527c7da5bf63089757a77051ef0cb0a8faa8d4773f9e8fc3d71",
+   "fp": "d1058eef28aad3f02e8015197bf1c6a4328a64e1d6acff101a917d96c3a9bac5",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "2142e448c11da1f5"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 130,
+   "id": "2026-12-24-au-teens-haikyu-volleyball-club-boom",
+   "title": "호주 10대는 만화 보고 배구 클럽에 간다 — 15~17세 5위, 고교 대회 342팀",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-24",
+   "prev": "d1058eef28aad3f02e8015197bf1c6a4328a64e1d6acff101a917d96c3a9bac5",
+   "fp": "2d8bc509166fbdf0e882adf95cc364d5637acf40bd677d46ced6823dd6a2bfe7",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "240d7d5b900851cb"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 131,
+   "id": "2026-12-24-us-20s-womens-sports-bar",
+   "title": "미국 20대는 여자 경기만 트는 술집에 모인다 — '여자 스포츠 바' 1년 새 6곳에서 24곳으로",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-24",
+   "prev": "2d8bc509166fbdf0e882adf95cc364d5637acf40bd677d46ced6823dd6a2bfe7",
+   "fp": "f8170b2fe8acd64f5eedbb071ac0904d82decc990cd6d0bf292ab73e317c6e19",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "6b871578a6d3e49e"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 132,
+   "id": "2026-12-24-eu-20s-crazy-golf-bars",
+   "title": "영국 20대는 칵테일 들고 미니골프 친다 — 실내 '크레이지 골프 바' 100곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-24",
+   "prev": "f8170b2fe8acd64f5eedbb071ac0904d82decc990cd6d0bf292ab73e317c6e19",
+   "fp": "b5c0d1d4c8dcecd2b231bdbf99cfc2c4e71b866ad9dc5b4fd4ddbb31547083bb",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-24",
+     "h": "fff33901f9086a6d"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 133,
+   "id": "2026-12-25-jp-20s-women-barbershop",
+   "title": "일본 20대 여성 12명 중 1명은 이발소에 간다 — 커트·면도 3,941엔",
+   "eta": "2028 이후",
+   "sealed": "2026-12-25",
+   "prev": "b5c0d1d4c8dcecd2b231bdbf99cfc2c4e71b866ad9dc5b4fd4ddbb31547083bb",
+   "fp": "475c2702622680b71bf63be90ad7ea7bc4319b97350ac4445e92fa2162b95e72",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-25",
+     "h": "c9bdafd3d2632116"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 134,
+   "id": "2026-12-25-cn-20s-wonang-lazy-travel",
+   "title": "중국 20대의 여행은 '쫄보 코스' — 천천히 내려 주는 번지, 입장권 4배",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-25",
+   "prev": "475c2702622680b71bf63be90ad7ea7bc4319b97350ac4445e92fa2162b95e72",
+   "fp": "a3f2ff069078070a8cf6fa966ba3eea3211aa9c876c9bfcbedfcc85027c7adcd",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-25",
+     "h": "bdeeeff88db3f43b"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 135,
+   "id": "2026-12-25-th-20s-pharmacy-delivery-chat",
+   "title": "태국 20대는 약을 배달앱으로 시킨다 — 약사 채팅 상담 첫해 100만 건",
+   "eta": "2028 이후",
+   "sealed": "2026-12-25",
+   "prev": "a3f2ff069078070a8cf6fa966ba3eea3211aa9c876c9bfcbedfcc85027c7adcd",
+   "fp": "68235b299b4d66139cd129078fab49e203f2e06c15a8f6eddc3302d3ce851231",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-25",
+     "h": "a23a6825a8d0841e"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 136,
+   "id": "2026-12-25-us-30s-mediterranean-bowl-fast-casual",
+   "title": "미국 30대 점심은 '지중해식 보울' — 카바 매장 500곳, 매출 1년 새 22%",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-25",
+   "prev": "68235b299b4d66139cd129078fab49e203f2e06c15a8f6eddc3302d3ce851231",
+   "fp": "a006c1ada68fc66ec1a7c6bf61cc055a02ea9374552069bb7bedab95265774b0",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-25",
+     "h": "adf59085f0382be9"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 137,
+   "id": "2026-12-26-eu-30s-france-home-hairdresser",
+   "title": "프랑스 미용사 3명 중 1명은 손님 집으로 간다 — 출장 미용 31,501곳, 13년 새 4배",
+   "eta": "2028 이후",
+   "sealed": "2026-12-26",
+   "prev": "a006c1ada68fc66ec1a7c6bf61cc055a02ea9374552069bb7bedab95265774b0",
+   "fp": "581ff991cfcc51fa92a68361829cc8f72db8820485c720fec6934a4edb08629b",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-26",
+     "h": "a9b470c97a9cef12"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 138,
+   "id": "2026-12-26-jp-30s-grocery-crane-game",
+   "title": "일본 30대 부모는 뽑기방에서 양파를 뽑는다 — 1회 100엔 '식품 크레인 게임'",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-26",
+   "prev": "581ff991cfcc51fa92a68361829cc8f72db8820485c720fec6934a4edb08629b",
+   "fp": "fda54ee7556de30bbfad77e13d53b9d959c932bc76f3bcac8f59263cc4202b61",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-26",
+     "h": "61e7f53ef8204538"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 139,
+   "id": "2026-12-26-cn-30s-river-trekking-suxi",
+   "title": "중국 30대 가족의 여름은 계곡을 거슬러 걷는 '쑤시' — 검색 387% 늘고 4억 명이 야외로",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-26",
+   "prev": "fda54ee7556de30bbfad77e13d53b9d959c932bc76f3bcac8f59263cc4202b61",
+   "fp": "c0c902fb63745ff3abbfa731d1c8a18282cf3bf4ebe771034f00240982cae1b5",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-26",
+     "h": "f06f6ede5ec36d53"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 140,
+   "id": "2026-12-26-tw-30s-self-pay-pt-clinic",
+   "title": "대만 30대는 의사 없이 물리치료사에게 간다 — 자비 '물리치료소' 562곳",
+   "eta": "2028 이후",
+   "sealed": "2026-12-26",
+   "prev": "c0c902fb63745ff3abbfa731d1c8a18282cf3bf4ebe771034f00240982cae1b5",
+   "fp": "56b238691f8082326d49fa091899aa621acb92bed6b952d8b4d0428a1563e6a4",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-26",
+     "h": "7be685d916631fa5"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 141,
+   "id": "2026-12-27-us-50s-pelvic-floor-physical-therapy",
+   "title": "미국 40~50대 여성은 요실금에 물리치료사를 찾는다 — 골반 치료사 76% '우리 동네엔 모자라요'",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-27",
+   "prev": "56b238691f8082326d49fa091899aa621acb92bed6b952d8b4d0428a1563e6a4",
+   "fp": "e374c17197fd43de47f7e9fd54fd0e67f0ce7f375fb518c71b58ee4e26b98fab",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-27",
+     "h": "821e23fe38dfcf8b"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 142,
+   "id": "2026-12-27-eu-50s-uk-cold-sea-swim-menopause",
+   "title": "영국 50대 여성은 갱년기에 찬 바다로 간다 — 바다 수영 모임 회원 10만 8천 명",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-27",
+   "prev": "e374c17197fd43de47f7e9fd54fd0e67f0ce7f375fb518c71b58ee4e26b98fab",
+   "fp": "b6c96d6fc689d41b6cb8d22bf85bf867aa7afc529de772924419486157aa6545",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-27",
+     "h": "1d5a5444b1cefdb2"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 143,
+   "id": "2026-12-27-jp-50s-kaigo-datsumo-care-hair-removal",
+   "title": "일본 40~50대는 간병받을 날을 위해 제모한다 — '간병 제모' 여성 78.9%",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-27",
+   "prev": "b6c96d6fc689d41b6cb8d22bf85bf867aa7afc529de772924419486157aa6545",
+   "fp": "e949f6d09357fe23283f116e66ac34813224d6a349ed007d6309bdc9f90522fc",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-27",
+     "h": "ff032d75d8b74fdb"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 144,
+   "id": "2026-12-27-cn-50s-copper-figurine-middle-aged-men",
+   "title": "중국 40~50대 남자는 책상 위에 구리 조각을 올린다 — 재구매율 53%",
+   "eta": "2028 이후",
+   "sealed": "2026-12-27",
+   "prev": "e949f6d09357fe23283f116e66ac34813224d6a349ed007d6309bdc9f90522fc",
+   "fp": "e586d3fc086f62fe3bff5ae91e97ee7ac0d413b33ea996b1b213d47fdb568da0",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-27",
+     "h": "66c7b30fd7d5dfd1"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 145,
+   "id": "2026-12-28-us-60s-aging-in-place-village",
+   "title": "독거노인 돌봄 서비스, 미국은 이웃끼리 회비 내고 만든다 — '빌리지' 300곳",
+   "eta": "2028 이후",
+   "sealed": "2026-12-28",
+   "prev": "e586d3fc086f62fe3bff5ae91e97ee7ac0d413b33ea996b1b213d47fdb568da0",
+   "fp": "cd3c93e7d0c3b2281826f6088e1d37fe3dfe19f7ca7c7d366ab473c2fc15cb16",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-28",
+     "h": "bf77c1723264a804"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 146,
+   "id": "2026-12-28-eu-60s-uk-chatty-cafe-table",
+   "title": "노인 외로움, 영국 카페는 테이블에 '말 걸어도 돼요' 팻말을 둔다 — 700곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-28",
+   "prev": "cd3c93e7d0c3b2281826f6088e1d37fe3dfe19f7ca7c7d366ab473c2fc15cb16",
+   "fp": "61cbab4b9adfb344fc81798fbdcc40b8a591df86286a9137ea4392eadd24f890",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-28",
+     "h": "812fa2c1d60c3340"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 147,
+   "id": "2026-12-28-jp-60s-kenko-mahjong",
+   "title": "노인 취미 활동, 일본은 돈 안 거는 '건강 마작' — 보험사 행사만 144회",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-28",
+   "prev": "61cbab4b9adfb344fc81798fbdcc40b8a591df86286a9137ea4392eadd24f890",
+   "fp": "497cb43d9395e5aa731b4ad1129a5803f4c29693bbdc5601664878050f319066",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-28",
+     "h": "56139d7e12683c07"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 148,
+   "id": "2026-12-28-cn-60s-silver-store-shanghai",
+   "title": "노인용품 매장, 상하이는 1,200㎡ '은발 상점' — 3주 만에 40만 위안",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-28",
+   "prev": "497cb43d9395e5aa731b4ad1129a5803f4c29693bbdc5601664878050f319066",
+   "fp": "2ff220930fcf498ae06664d0db6301da40de82717062b84f64d4e5caa87ad338",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-28",
+     "h": "f681ed77b141b02c"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 149,
+   "id": "2026-12-29-th-50s-mutelu-lucky-color-nail",
+   "title": "행운의 색, 태국 네일샵은 생일 요일로 손톱 색을 고른다 — X세대 90.7%가 '무테루'",
+   "eta": "2027 상반기",
+   "sealed": "2026-12-29",
+   "prev": "2ff220930fcf498ae06664d0db6301da40de82717062b84f64d4e5caa87ad338",
+   "fp": "7e7fc92d4702bf4aad0b71d78c8a1a4cb57f618551ed8a6edd9e21813e12e02b",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "1d061ad00287a0d6"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 150,
+   "id": "2026-12-29-tw-60s-gym-no-membership-senior-class",
+   "title": "60대 근력운동, 대만 헬스장은 회원권 없이 4회 2,000元 입문반을 판다 — 30곳",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-29",
+   "prev": "7e7fc92d4702bf4aad0b71d78c8a1a4cb57f618551ed8a6edd9e21813e12e02b",
+   "fp": "924cd9024984b813000258a555ad33ed7e9c37f30b088f6325241e62f63b89a7",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "a842da423c8cad07"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 151,
+   "id": "2026-12-29-us-infants-ninja-gym-kids",
+   "title": "유아 체육, 미국 아이는 '닌자 짐'에서 장애물을 넘는다 — 한 체인만 5만 명",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-29",
+   "prev": "924cd9024984b813000258a555ad33ed7e9c37f30b088f6325241e62f63b89a7",
+   "fp": "ff42c2780d0b9d7cc181e487d80a77140a1053a01da44f2c2dbee71ad386bb09",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "c97a44727f5985ee"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 152,
+   "id": "2026-12-29-eu-infants-kinderhotel-childcare-hours",
+   "title": "아이와 호텔, 독일·오스트리아 가족호텔은 주 35시간 보육을 약속한다",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-29",
+   "prev": "ff42c2780d0b9d7cc181e487d80a77140a1053a01da44f2c2dbee71ad386bb09",
+   "fp": "4e7a41e85f7714e429844cd7b94117a555af8e699d78f8a64b6922bba8a39a54",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "63b8d5feb29898ca"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 153,
+   "id": "2026-12-29-jp-infants-nap-check-sensor-daycare",
+   "title": "어린이집 낮잠, 일본 0세 반은 센서가 5분마다 본다 — 2025년 낮잠 중 사망 사고 0건",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-29",
+   "prev": "4e7a41e85f7714e429844cd7b94117a555af8e699d78f8a64b6922bba8a39a54",
+   "fp": "8f80fb291f2ffa76d315cd7a28c9cc15738643e9c18eacdf2d63318ba55ef51e",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-29",
+     "h": "972900acebbbc5ce"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 154,
+   "id": "2026-12-30-us-20s-pickle-lemonade",
+   "title": "카페 신메뉴, 미국은 '피클 레모네이드'까지 나왔다 — 피클 맛 과자 30% 증가",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-30",
+   "prev": "8f80fb291f2ffa76d315cd7a28c9cc15738643e9c18eacdf2d63318ba55ef51e",
+   "fp": "cd85b4c129ec9417f9e4a59b528a3226cbb40b1ce691ad7d5c509c1237477e5f",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-30",
+     "h": "26c773dc343bdb53"
+    },
+    "changes": []
+   }
   }
  ]
 }
