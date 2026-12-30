@@ -1381,7 +1381,14 @@
    "sealed": "2026-12-13",
    "prev": "c958eecf0afdeaab75070da7940073a5573d75702785bddab15d243ebc42f1f2",
    "fp": "7bfa6b88f2c610189a0b1af893564bbcef314778dc89184f775d66ab9a2eb994",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-30",
+     "h": "52a2b91df250fbea"
+    },
+    "changes": []
+   }
   },
   {
    "n": 83,
@@ -1391,7 +1398,14 @@
    "sealed": "2026-12-13",
    "prev": "7bfa6b88f2c610189a0b1af893564bbcef314778dc89184f775d66ab9a2eb994",
    "fp": "e9fdb92614af77e1ece1bd5d540ce4b80b9530ad18f6c4130578e801221c1838",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-30",
+     "h": "e7a7a4a1c4e06c08"
+    },
+    "changes": []
+   }
   },
   {
    "n": 84,
@@ -2547,6 +2561,23 @@
     "first": {
      "date": "2026-12-30",
      "h": "26c773dc343bdb53"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 155,
+   "id": "2026-12-30-au-infants-nippers-beach-club",
+   "title": "생존수영, 호주 아이는 매주 바다에서 배운다 — NSW주 니퍼스 2만 9,640명",
+   "eta": "2027 하반기",
+   "sealed": "2026-12-30",
+   "prev": "cd85b4c129ec9417f9e4a59b528a3226cbb40b1ce691ad7d5c509c1237477e5f",
+   "fp": "bb24e8c7c7af5b361406f9221abd6236a9f8f81d69426e15b574f5368dd9f216",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2026-12-30",
+     "h": "0d697d0260760fb2"
     },
     "changes": []
    }
