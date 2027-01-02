@@ -2951,6 +2951,23 @@
     },
     "changes": []
    }
+  },
+  {
+   "n": 172,
+   "id": "2027-01-02-cn-20s-milk-skin-ice-milk",
+   "title": "우유 디저트 신메뉴, 중국은 우유 막을 걷어 얹어 판다 — 영상 1억 회",
+   "eta": "2027 하반기",
+   "sealed": "2027-01-02",
+   "prev": "2c875463b415a9f293047a95042ae3b29c903266b4deb6f979249d1fcbc4e096",
+   "fp": "a0dd174e90ef23a3a43536a5a741e7d6d0e22442eb0efbcea9a837fbfd7b5dcf",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2027-01-02",
+     "h": "1e4c7cd6ff89aa18"
+    },
+    "changes": []
+   }
   }
  ]
 }
