@@ -1607,7 +1607,14 @@
    "sealed": "2026-12-15",
    "prev": "9fc79a69350c0d872f39cf276407fd3cf8fc3024926ba415e97b1a7c503f56b3",
    "fp": "d52c88a900969dcd6a6021f4231b78b93bbbf41431ccee22cad590b0050bcc82",
-   "changes": []
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2027-01-02",
+     "h": "f73a597f155520ab"
+    },
+    "changes": []
+   }
   },
   {
    "n": 93,
@@ -2965,6 +2972,23 @@
     "first": {
      "date": "2027-01-02",
      "h": "1e4c7cd6ff89aa18"
+    },
+    "changes": []
+   }
+  },
+  {
+   "n": 173,
+   "id": "2027-01-02-cn-30s-conveyor-belt-bbq-buffet",
+   "title": "고기 무한리필, 중국은 회전초밥 레일에 올렸다 — 1인 1화로, 새 브랜드 20개",
+   "eta": "2027 하반기",
+   "sealed": "2027-01-02",
+   "prev": "a0dd174e90ef23a3a43536a5a741e7d6d0e22442eb0efbcea9a837fbfd7b5dcf",
+   "fp": "fde7a81274877f8a25ba48bf32d667ae2cfc11c2eab57f94344afcb148831105",
+   "changes": [],
+   "gates": {
+    "first": {
+     "date": "2027-01-02",
+     "h": "bb899d73337b7bcc"
     },
     "changes": []
    }
